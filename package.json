@@ -1,0 +1,12 @@
+{
+  "name": "melora-song-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MELORA.SONG Telegram bot for Render",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
